@@ -1,0 +1,62 @@
+{
+  "name": "Daily US/UK/EU Software Tenders & Grants Radar (Apify -> Slack)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Every Morning 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/facile_jar~global-grants-gov-tenders-ai/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"techOnly\": true, \"enrichedOnly\": true, \"minScore\": 7, \"sort\": \"score_desc\", \"maxItems\": 15}"
+      },
+      "id": "apify-fetch",
+      "name": "Fetch AI-Scored Tenders (Apify Store)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.SLACK_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"text\": \"*[\" + $json.region + \" · \" + $json.countryCode + \"] \" + ($json.titleEn || $json.title) + \"*\\nScore: \" + $json.aiOpportunityScore + \"/10 | Budget: $\" + ($json.budgetUsdEst || \"TBD\") + \"\\n\" + ($json.aiSummaryEn || \"\") + \"\\n\" + $json.sourceUrl}"
+      },
+      "id": "slack-notify",
+      "name": "Post to Slack / Discord",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Every Morning 08:00": {
+      "main": [[{ "node": "Fetch AI-Scored Tenders (Apify Store)", "type": "main", "index": 0 }]]
+    },
+    "Fetch AI-Scored Tenders (Apify Store)": {
+      "main": [[{ "node": "Post to Slack / Discord", "type": "main", "index": 0 }]]
+    }
+  },
+  "meta": {
+    "apifyStoreUrl": "https://apify.com/facile_jar/global-grants-gov-tenders-ai",
+    "rapidApiUrl": "https://rapidapi.com/GiaC%C6%B0%E1%BB%9Dng%C4%90%C3%A0m/api/global-government-grants-it-tenders-api"
+  }
+}

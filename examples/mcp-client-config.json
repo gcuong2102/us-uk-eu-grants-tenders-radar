@@ -1,0 +1,24 @@
+{
+  "name": "tenderpulse-mcp",
+  "endpoint": "https://tp-api.neveruploadpdf.com/v1/mcp",
+  "protocol": "JSON-RPC 2.0 (Streamable HTTP MCP)",
+  "tools": [
+    "search_grants_and_tenders",
+    "get_opportunity_details",
+    "get_market_stats"
+  ],
+  "exampleRequest": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "search_grants_and_tenders",
+      "arguments": {
+        "q": "cloud",
+        "region": "UK",
+        "tech_only": true,
+        "limit": 5
+      }
+    }
+  }
+}

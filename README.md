@@ -28,11 +28,13 @@ Software agencies, GovTech sales teams, indie startups hunting **non-dilutive gr
 
 ## Quick Start Options
 
-### Option 1: No-Code / n8n / Excel / CSV (Apify Store — `$2.00 / 1,000` AI-enriched items, Store Discounts up to 30%)
-Run directly or schedule daily on Apify Store (zero proxy cost, sub-2s execution):
+### Option 1: No-Code / n8n / Excel / CSV (Apify Store — `$2.00 / 1,000` records, Store Discounts up to 30%)
+Run directly or schedule daily on Apify Store (zero proxy cost, sub-2s execution, `$0` start fee on niche scrapers):
+- **US Federal Contracts (SAM.gov):** [SAM.gov Federal Contracts & RFPs Scraper (AI-Scored)](https://apify.com/facile_jar/sam-gov-tenders-ai-scraper)
+- **US Federal Grants (Grants.gov):** [Grants.gov Federal Grants Scraper (AI-Scored)](https://apify.com/facile_jar/us-grants-gov-ai-scraper)
+- **Europe (27 EU Countries — EU TED):** [EU TED Tenders Scraper — AI English Translation](https://apify.com/facile_jar/eu-ted-tenders-ai-scraper)
+- **United Kingdom (OCDS):** [UK Contracts Finder & Find a Tender Scraper (AI-Scored)](https://apify.com/facile_jar/uk-contracts-finder-fts-scraper)
 - **All-in-One (US + UK + EU):** [Grants.gov, EU TED & UK Tenders Scraper (AI-Translated)](https://apify.com/facile_jar/global-grants-gov-tenders-ai)
-- **Europe Only (27 EU Countries):** [EU TED Tenders Scraper — AI English Translation](https://apify.com/facile_jar/eu-ted-tenders-ai-scraper) (`$0` start fee)
-- **UK Only (OCDS):** [UK Contracts Finder & Find a Tender Scraper (AI-Scored)](https://apify.com/facile_jar/uk-contracts-finder-fts-scraper) (`$0` start fee)
 
 ### Option 2: Direct REST API (RapidAPI Hub — Free Tier + Pro `$19/mo`)
 Subscribe to the unified REST endpoint with full-text search, region, budget, and AI score filters:

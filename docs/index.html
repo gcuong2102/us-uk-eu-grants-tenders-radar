@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US SAM.gov, Grants.gov, EU TED & UK Tenders API & Scrapers (AI-Translated JSON)</title>
+  <meta name="description" content="Search live US SAM.gov federal contracts, Grants.gov non-dilutive grants, EU TED (27 countries translated to English), UK Contracts Finder, Find a Tender & AusTender opportunities via Apify, RapidAPI, n8n & MCP." />
+  <link rel="canonical" href="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/" />
+  <meta property="og:title" content="Global Government Grants & IT Tenders Radar — SAM.gov · Grants.gov · EU TED · UK OCDS" />
+  <meta property="og:description" content="Live AI-translated English JSON feed & Apify scrapers for US, UK, EU & Australian public sector software tenders and grants." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Global Government Software Tenders & Non-Dilutive Grants Feed (US SAM.gov, Grants.gov, EU TED, UK OCDS, AusTender)",
+    "description": "Continuously updated dataset and REST/MCP API of open US SAM.gov federal contracts, US Grants.gov grants, UK Contracts Finder, UK Find a Tender, EU TED (27 European countries translated into plain English), and Australian AusTender procurement notices with AI 1-10 fit scores.",
+    "url": "https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/",
+    "keywords": ["SAM.gov API", "Grants.gov scraper", "EU TED tenders English API", "UK Contracts Finder OCDS", "Find a Tender API", "AusTender API", "n8n government tenders", "GovTech MCP server"],
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" },
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://apify.com/facile_jar/eu-ted-tenders-ai-scraper" },
+      { "@type": "DataDownload", "encodingFormat": "application/rss+xml", "contentUrl": "https://tp-api.neveruploadpdf.com/v1/feed.xml" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --subtle: #f1f5f9;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text: #0f172a;
+      --secondary: #475569;
+      --muted: #64748b;
+      --sky: #0284c7;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; color: var(--text); text-decoration: none; }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .nav-links a { color: var(--secondary); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 56px 0 36px; }
+    .status-line { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--secondary); background: var(--surface); border: 1px solid var(--border); padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.2vw, 44px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; max-width: 820px; }
+    .lead { margin: 0 0 24px; color: var(--secondary); font-size: 17px; max-width: 720px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; height: 42px; padding: 0 18px;
+      border-radius: 9px; font-size: 14px; font-weight: 500; text-decoration: none; cursor: pointer; border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--text); color: #fff; }
+    .btn-secondary { background: var(--surface); color: var(--text); border-color: var(--border-strong); }
+    .grid-actors { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 28px 0 40px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+    .card p { margin: 0 0 14px; font-size: 13.5px; color: var(--secondary); }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 500; background: var(--subtle); color: var(--secondary); }
+    .tag-green { background: var(--green-soft); color: var(--green); }
+    .search-box { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .input { height: 40px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--border-strong); font: inherit; font-size: 14px; background: var(--surface); }
+    .input-q { flex: 1 1 240px; }
+    .opp-row { padding: 14px 0; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+    .opp-title { font-weight: 600; color: var(--text); text-decoration: none; display: block; margin-bottom: 4px; }
+    .opp-title:hover { color: var(--sky); }
+    .opp-meta { font-size: 12.5px; color: var(--muted); }
+    .opp-sum { font-size: 13.5px; color: var(--secondary); margin-top: 4px; max-width: 760px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 10px; overflow-x: auto; font-size: 12.5px; }
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar">
+        <img src="https://raw.githubusercontent.com/gcuong2102/us-uk-eu-grants-tenders-radar/main/assets/logo.png" alt="TenderPulse" />
+        <span>TenderPulse Open Procurement Radar</span>
+      </a>
+      <div class="nav-links">
+        <a href="#live-search">Live Search</a>
+        <a href="#apify-scrapers">Apify Scrapers</a>
+        <a href="#mcp">Claude / Cursor MCP</a>
+        <a href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar">GitHub &amp; n8n JSON</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="status-line"><span class="dot"></span><span id="liveCountLabel">3,100+ active US, UK, EU &amp; AU opportunities indexed</span></div>
+      <h1>US SAM.gov, Grants.gov, EU TED &amp; UK Tenders in Plain-English AI JSON</h1>
+      <p class="lead">One normalized schema across 6 official government procurement portals. Non-English European TED tenders (German, French, Dutch, Spanish, Polish, Nordic) are automatically translated into English with 1–10 B2B fit scores.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper">Run SAM.gov Scraper on Apify ($2 / 1K)</a>
+        <a class="btn btn-secondary" href="https://apify.com/facile_jar/eu-ted-tenders-ai-scraper">Run EU TED English Scraper</a>
+        <a class="btn btn-secondary" href="https://rapidapi.com/GiaC%C6%B0%E1%BB%9Dng%C4%90%C3%A0m/api/global-government-grants-it-tenders-api">RapidAPI REST Key (Free Tier)</a>
+      </div>
+    </section>
+
+    <section id="live-search" class="card" style="margin-bottom:32px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+        <h2 style="margin:0;font-size:18px">Live Public API Preview (10 newest matches)</h2>
+        <a class="mono" href="https://tp-api.neveruploadpdf.com/v1/feed.xml" style="color:var(--sky);text-decoration:none">RSS XML Feed</a>
+      </div>
+      <div class="search-box">
+        <input id="qInput" class="input input-q" type="search" placeholder="Filter by keyword (e.g. cloud, cybersecurity, AI, software, defence)..." />
+        <select id="regSelect" class="input">
+          <option value="">All Regions (US + EU + UK + AU)</option>
+          <option value="US">United States (SAM.gov + Grants.gov)</option>
+          <option value="EU">European Union (27 Countries — TED)</option>
+          <option value="UK">United Kingdom (Contracts Finder + FTS)</option>
+          <option value="AU">Australia (AusTender)</option>
+        </select>
+        <button id="btnSearch" class="btn btn-primary" type="button" style="height:40px">Search Live</button>
+      </div>
+      <div id="resultsBox"><div class="opp-meta">Loading live government tenders &amp; grants...</div></div>
+    </section>
+
+    <h2 id="apify-scrapers" style="font-size:20px;margin:0 0 6px">Dedicated Apify Store Scrapers ($0 Start Fee · $2.00 / 1,000 Records)</h2>
+    <p style="margin:0;color:var(--secondary);font-size:14px">Export directly to JSON, CSV, Excel, Google Sheets, n8n, Make, or Apify MCP using your free monthly Apify credits.</p>
+
+    <div class="grid-actors">
+      <div class="card">
+        <h3>SAM.gov Federal Contracts &amp; RFPs</h3>
+        <p>Active US federal solicitations, combined synopses, presolicitations &amp; sources sought filtered by NAICS code or keyword.</p>
+        <div class="card-foot"><span class="tag tag-green">$0 start · $2/1K</span><a href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper">Open on Apify &rarr;</a></div>
+      </div>
+      <div class="card">
+        <h3>Grants.gov Federal Grants</h3>
+        <p>Non-dilutive US federal funding (SBIR/STTR, NASA, NSF, NIH, DOE, EPA) with USD award ceilings &amp; small-business flags.</p>
+        <div class="card-foot"><span class="tag tag-green">$0 start · $2/1K</span><a href="https://apify.com/facile_jar/us-grants-gov-ai-scraper">Open on Apify &rarr;</a></div>
+      </div>
+      <div class="card">
+        <h3>EU TED Tenders (AI English)</h3>
+        <p>All 27 EU member states automatically translated from German, French, Spanish, Dutch, Polish &amp; Nordic into English JSON.</p>
+        <div class="card-foot"><span class="tag tag-green">$0 start · $2/1K</span><a href="https://apify.com/facile_jar/eu-ted-tenders-ai-scraper">Open on Apify &rarr;</a></div>
+      </div>
+      <div class="card">
+        <h3>UK Contracts Finder &amp; Find a Tender</h3>
+        <p>Unified UK OCDS feed covering NHS, councils, G-Cloud &amp; central government contracts with SME suitability flags.</p>
+        <div class="card-foot"><span class="tag tag-green">$0 start · $2/1K</span><a href="https://apify.com/facile_jar/uk-contracts-finder-fts-scraper">Open on Apify &rarr;</a></div>
+      </div>
+      <div class="card">
+        <h3>All-in-One Multi-Region Scraper</h3>
+        <p>Query US, UK, EU &amp; Australian tech tenders and grants simultaneously in one normalized dataset.</p>
+        <div class="card-foot"><span class="tag tag-green">Store Discounts -30%</span><a href="https://apify.com/facile_jar/global-grants-gov-tenders-ai">Open on Apify &rarr;</a></div>
+      </div>
+      <div class="card">
+        <h3>1-Click n8n Daily Slack Radar</h3>
+        <p>Importable open-source n8n workflow template + Python &amp; Node.js scripts to alert your sales team every morning.</p>
+        <div class="card-foot"><span class="tag">MIT Open Source</span><a href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar">Download JSON &rarr;</a></div>
+      </div>
+    </div>
+
+    <section id="mcp" class="card">
+      <h2 style="margin:0 0 8px;font-size:18px">Connect Claude, Cursor or Custom AI Agents via MCP</h2>
+      <p style="margin:0 0 12px;color:var(--secondary);font-size:14px">Streamable HTTP JSON-RPC 2.0 Model Context Protocol endpoint with <code>search_grants_and_tenders</code>, <code>get_opportunity_details</code>, and <code>get_market_stats</code>:</p>
+      <pre class="mono">curl -X POST https://tp-api.neveruploadpdf.com/v1/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_grants_and_tenders","arguments":{"region":"US","tech_only":true,"limit":5}}}'</pre>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      MIT Starter Kit &amp; Live Documentation · <a href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar">GitHub Repository</a> · <a href="https://apify.com/facile_jar">Apify Store Profile</a> · <a href="https://rapidapi.com/GiaC%C6%B0%E1%BB%9Dng%C4%90%C3%A0m/api/global-government-grants-it-tenders-api">RapidAPI Hub</a>
+    </div>
+  </footer>
+
+  <script>
+    const API = 'https://tp-api.neveruploadpdf.com';
+    const esc = (s) => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    async function loadStats() {
+      try {
+        const r = await fetch(`${API}/v1/stats`);
+        if (!r.ok) return;
+        const d = await r.json();
+        if (d.totalOpportunities) {
+          document.getElementById('liveCountLabel').textContent =
+            `${Number(d.totalOpportunities).toLocaleString('en-US')} live US, EU, UK & AU opportunities indexed (${Number(d.aiEnrichedOpportunities || 0).toLocaleString('en-US')} AI-translated)`;
+        }
+      } catch {}
+    }
+    async function runSearch() {
+      const box = document.getElementById('resultsBox');
+      box.innerHTML = '<div class="opp-meta">Querying live feed...</div>';
+      const params = new URLSearchParams({ tech_only: 'true', limit: '8', sort: 'published_desc' });
+      const q = document.getElementById('qInput').value.trim();
+      const reg = document.getElementById('regSelect').value;
+      if (q) params.set('q', q);
+      if (reg) params.set('region', reg);
+      try {
+        const r = await fetch(`${API}/v1/opportunities?${params}`);
+        const d = await r.json();
+        const items = d.items || [];
+        if (!items.length) {
+          box.innerHTML = '<div class="opp-meta">No preview matches found. Try clearing filters or run full search on Apify Store.</div>';
+          return;
+        }
+        box.innerHTML = items.map((o) => {
+          const budget = o.budgetUsdEst ? `$${Number(o.budgetUsdEst).toLocaleString('en-US')}` : 'Budget TBD';
+          const score = o.aiOpportunityScore ? ` · AI Fit ${o.aiOpportunityScore}/10` : '';
+          return `<div class="opp-row">
+            <div>
+              <a class="opp-title" href="${esc(o.sourceUrl)}" target="_blank" rel="noopener">${esc(o.titleEn || o.title)}</a>
+              <div class="opp-meta mono">[${esc(o.region)} · ${esc(o.countryCode)}] ${esc(o.buyerName || o.source)} · ${budget}${score}</div>
+              ${o.aiSummaryEn ? `<div class="opp-sum">${esc(o.aiSummaryEn)}</div>` : ''}
+            </div>
+            <a class="btn btn-secondary" style="height:32px;font-size:12.5px;padding:0 12px" href="https://apify.com/facile_jar/global-grants-gov-tenders-ai" target="_blank" rel="noopener">Export Full JSON</a>
+          </div>`;
+        }).join('');
+      } catch {
+        box.innerHTML = '<div class="opp-meta">Live preview temporarily unreachable. Run directly on Apify Store below.</div>';
+      }
+    }
+    document.getElementById('btnSearch').addEventListener('click', runSearch);
+    document.getElementById('qInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') runSearch(); });
+    document.getElementById('regSelect').addEventListener('change', runSearch);
+    loadStats();
+    runSearch();
+  </script>
+</body>
+</html>

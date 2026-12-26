@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.gcuong2102/government-grants-tenders-mcp",
+  "description": "Search live AI-translated US SAM.gov, Grants.gov, UK Contracts Finder, EU TED & AusTender software tenders and grants.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar",
+    "source": "github"
+  },
+  "version": "1.3.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tp-api.neveruploadpdf.com/v1/mcp"
+    }
+  ]
+}

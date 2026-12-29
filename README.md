@@ -7,7 +7,7 @@
 [![Live Search Portal](https://img.shields.io/badge/Live%20Search-Preview%20Portal-0284C7?style=flat-square)](https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/)
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-%240.50%20%2F%201K%20%C2%B7%20%240%20Start-047857?style=flat-square)](https://apify.com/facile_jar)
 [![Government Tenders & Federal Grants Radar MCP connector](https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp)
-[![Glama MCP Server](https://img.shields.io/badge/Glama%20MCP-Inspected%20Grade%20A-37a169?style=flat-square)](https://glama.ai/mcp/servers/@gcuong2102/us-uk-eu-grants-tenders-radar)
+[![gcuong2102/us-uk-eu-grants-tenders-radar MCP server](https://glama.ai/mcp/servers/gcuong2102/us-uk-eu-grants-tenders-radar/badges/score.svg)](https://glama.ai/mcp/servers/gcuong2102/us-uk-eu-grants-tenders-radar)
 [![RSS Feed](https://img.shields.io/badge/Live%20RSS-XML%20Feed-D97706?style=flat-square)](https://tp-api.neveruploadpdf.com/v1/feed.xml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
 
@@ -68,7 +68,7 @@ Open-source **n8n workflow templates**, **Python & Node.js examples**, **live in
 
 You can browse the verified tool schemas, check the independent **Grade A** Tool Definition Quality Score, and test this server online before installing:
 - **Glama Remote MCP Connector (Grade A):** https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp
-- **Glama Local MCP Server Listing:** https://glama.ai/mcp/servers/@gcuong2102/us-uk-eu-grants-tenders-radar
+- **Glama Local MCP Server Listing:** https://glama.ai/mcp/servers/gcuong2102/us-uk-eu-grants-tenders-radar
 - **Online MCP Inspector:** https://glama.ai/mcp/inspector
 
 Or test via `curl`:

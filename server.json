@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gcuong2102/government-grants-tenders-mcp",
-  "description": "Search live US SAM.gov federal contracts, Grants.gov grants, EU TED (27 countries translated to English), UK Contracts Finder/FTS & AusTender procurement opportunities.",
-  "status": "active",
+  "title": "Government Tenders & Federal Grants Radar",
+  "description": "Live US SAM.gov, Grants.gov, EU TED (English), UK OCDS & AusTender government tenders & grants.",
   "repository": {
     "url": "https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar",
     "source": "github"

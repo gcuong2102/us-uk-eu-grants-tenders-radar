@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Government Tenders &amp; Federal Grants MCP Server (SAM.gov, Grants.gov, EU TED, UK OCDS)</title>
+  <meta name="description" content="Remote Streamable-HTTP Model Context Protocol (MCP) server giving Claude Desktop, Cursor, Windsurf &amp; custom AI agents live search access to US SAM.gov, Grants.gov, EU TED, UK Contracts Finder &amp; AusTender." />
+  <link rel="canonical" href="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/mcp-government-tenders.html" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { margin:0; font-family:'Plus Jakarta Sans',sans-serif; background:#f6f8fa; color:#0f172a; line-height:1.6; font-size:15px; }
+    .mono { font-family:'JetBrains Mono',monospace; font-size:13px; font-variant-numeric:tabular-nums; }
+    .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+    header { background:#fff; border-bottom:1px solid rgba(15,23,42,0.09); padding:16px 0; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .nav a { color:#475569; text-decoration:none; font-size:14px; font-weight:500; }
+    .hero { padding:48px 0 28px; }
+    h1 { margin:0 0 12px; font-size:34px; font-weight:600; letter-spacing:-0.02em; line-height:1.2; }
+    .lead { margin:0 0 24px; color:#475569; font-size:17px; max-width:720px; }
+    .btn { display:inline-flex; align-items:center; height:40px; padding:0 16px; border-radius:8px; font-size:14px; font-weight:500; text-decoration:none; margin-right:12px; }
+    .btn-primary { background:#0f172a; color:#fff; }
+    .btn-secondary { background:#fff; color:#0f172a; border:1px solid rgba(15,23,42,0.18); }
+    .card { background:#fff; border:1px solid rgba(15,23,42,0.09); border-radius:14px; padding:24px; margin-bottom:24px; }
+    pre { background:#0f172a; color:#e2e8f0; padding:16px; border-radius:10px; overflow-x:auto; font-size:13px; }
+    footer { padding:32px 0 48px; color:#64748b; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="./" style="color:#0f172a;font-weight:600">TenderPulse Radar</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="./sam-gov-api.html">SAM.gov API</a>
+        <a href="./grants-gov-api.html">Grants.gov API</a>
+        <a href="./eu-ted-english-api.html">EU TED English</a>
+        <a href="./uk-contracts-finder-api.html">UK OCDS</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Remote HTTP MCP Server for Government Tenders &amp; Federal Grants</h1>
+      <p class="lead">Zero local installation required. Connect Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI agent directly to live US SAM.gov, Grants.gov, EU TED (English-translated), UK Contracts Finder/FTS, and Australia AusTender feeds.</p>
+      <a class="btn btn-primary" href="https://apify.com/facile_jar/global-grants-gov-tenders-ai">Full Bulk Export via Apify MCP ($0.50 / 1K)</a>
+      <a class="btn btn-secondary" href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar">GitHub Manifests</a>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px;font-size:18px">1. Cursor / Claude Desktop / VS Code MCP Config</h2>
+      <pre class="mono">{
+  "mcpServers": {
+    "government-grants-tenders": {
+      "url": "https://tp-api.neveruploadpdf.com/v1/mcp"
+    }
+  }
+}</pre>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px;font-size:18px">2. Available MCP Tools</h2>
+      <ul style="margin:0;padding-left:20px;color:#475569">
+        <li><code class="mono">search_grants_and_tenders</code> — Search open contracts &amp; federal grants by keyword, region (<code>US</code>, <code>EU</code>, <code>UK</code>, <code>AU</code>), budget, or SME fit score</li>
+        <li><code class="mono">get_opportunity_details</code> — Fetch full raw solicitation text, AI summary, eligibility breakdown, required skills, and official source link</li>
+        <li><code class="mono">get_market_stats</code> — Live inventory statistics across all 6 official government procurement portals</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap"><a href="./" style="color:#475569">Back to Global Procurement Radar</a></footer>
+</body>
+</html>

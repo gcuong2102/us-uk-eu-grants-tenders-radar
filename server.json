@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "io.github.gcuong2102/government-grants-tenders-mcp",
-  "description": "Search live AI-translated US SAM.gov, Grants.gov, UK Contracts Finder, EU TED & AusTender software tenders and grants.",
+  "description": "Search live US SAM.gov federal contracts, Grants.gov grants, EU TED (27 countries translated to English), UK Contracts Finder/FTS & AusTender procurement opportunities.",
   "status": "active",
   "repository": {
     "url": "https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar",
     "source": "github"
   },
-  "version": "1.3.0",
+  "version": "1.3.2",
   "remotes": [
     {
       "type": "streamable-http",

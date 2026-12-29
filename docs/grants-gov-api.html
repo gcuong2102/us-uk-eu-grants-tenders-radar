@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grants.gov Federal Grants Scraper &amp; Synopsis JSON API ($0.50 / 1K)</title>
+  <meta name="description" content="Extract all 2,500+ open &amp; forecasted US Grants.gov federal grants across Nonprofits, Universities, NIH/HHS, NSF, DOE, USDA &amp; SBIR with USD award ceilings, ALNs, eligibility &amp; full synopses at $0.50 per 1,000 records." />
+  <link rel="canonical" href="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/grants-gov-api.html" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { margin:0; font-family:'Plus Jakarta Sans',sans-serif; background:#f6f8fa; color:#0f172a; line-height:1.6; font-size:15px; }
+    .mono { font-family:'JetBrains Mono',monospace; font-size:13px; font-variant-numeric:tabular-nums; }
+    .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+    header { background:#fff; border-bottom:1px solid rgba(15,23,42,0.09); padding:16px 0; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .nav a { color:#475569; text-decoration:none; font-size:14px; font-weight:500; }
+    .hero { padding:48px 0 28px; }
+    h1 { margin:0 0 12px; font-size:34px; font-weight:600; letter-spacing:-0.02em; line-height:1.2; }
+    .lead { margin:0 0 24px; color:#475569; font-size:17px; max-width:720px; }
+    .btn { display:inline-flex; align-items:center; height:40px; padding:0 16px; border-radius:8px; font-size:14px; font-weight:500; text-decoration:none; margin-right:12px; }
+    .btn-primary { background:#0f172a; color:#fff; }
+    .btn-secondary { background:#fff; color:#0f172a; border:1px solid rgba(15,23,42,0.18); }
+    .card { background:#fff; border:1px solid rgba(15,23,42,0.09); border-radius:14px; padding:24px; margin-bottom:24px; }
+    pre { background:#0f172a; color:#e2e8f0; padding:16px; border-radius:10px; overflow-x:auto; font-size:13px; }
+    .opp { padding:12px 0; border-top:1px solid rgba(15,23,42,0.09); }
+    .opp a { font-weight:600; color:#0f172a; text-decoration:none; }
+    .opp a:hover { color:#0284c7; }
+    footer { padding:32px 0 48px; color:#64748b; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="./" style="color:#0f172a;font-weight:600">TenderPulse Radar</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="./sam-gov-api.html">SAM.gov API</a>
+        <a href="./eu-ted-english-api.html">EU TED English</a>
+        <a href="./uk-contracts-finder-api.html">UK OCDS</a>
+        <a href="./mcp-government-tenders.html">MCP Server</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Grants.gov Federal Grants Scraper &amp; Full Synopsis API</h1>
+      <p class="lead">Automatically merges Grants.gov search results with detailed opportunity synopses — returning USD award ceilings, award floors, total program funding, ALN/CFDA numbers, 501(c)(3)/University/Small Business eligibility, and agency contact emails for $0.50 per 1,000 grants.</p>
+      <a class="btn btn-primary" href="https://apify.com/facile_jar/us-grants-gov-ai-scraper">Run Grants.gov Scraper ($0.50 / 1K)</a>
+      <a class="btn btn-secondary" href="./">All Portals Search</a>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 12px;font-size:18px">Extract Enriched Federal Grants via HTTP / n8n</h2>
+      <pre class="mono">curl -X POST "https://api.apify.com/v2/acts/facile_jar~us-grants-gov-ai-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"query":"healthcare","oppStatuses":"posted|forecasted","includeSynopsis":true,"maxItems":50}'</pre>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px;font-size:18px">Live US Grants.gov Preview</h2>
+      <div id="list" class="mono" style="color:#64748b">Loading latest federal grants...</div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="./" style="color:#475569">Back to Global Procurement Radar</a></footer>
+  <script>
+    fetch('https://tp-api.neveruploadpdf.com/v1/opportunities?region=US&source=us_grants_gov&limit=8')
+      .then(r => r.json())
+      .then(d => {
+        const items = d.items || [];
+        document.getElementById('list').innerHTML = items.map(o =>
+          `<div class="opp"><a href="${o.sourceUrl}" target="_blank" rel="noopener">${o.titleEn || o.title}</a><div style="font-size:12.5px;color:#64748b">${o.buyerName || 'US Federal Grant'} · Ceiling: ${o.budgetUsdEst ? '$' + Number(o.budgetUsdEst).toLocaleString('en-US') : 'See synopsis'}</div></div>`
+        ).join('') || 'Run full 2,500+ grant search on Apify Store.';
+      }).catch(() => {});
+  </script>
+</body>
+</html>

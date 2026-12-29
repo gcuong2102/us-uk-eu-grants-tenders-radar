@@ -5,4 +5,29 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/sam-gov-api.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/grants-gov-api.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/eu-ted-english-api.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/uk-contracts-finder-api.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/mcp-government-tenders.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>

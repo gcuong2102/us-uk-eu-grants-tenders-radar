@@ -46,11 +46,22 @@
     </section>
 
     <section class="card">
-      <h2 style="margin:0 0 8px;font-size:18px">1. Cursor / Claude Desktop / VS Code MCP Config</h2>
+      <h2 style="margin:0 0 8px;font-size:18px">1. Remote HTTP or Local npx MCP Config (Claude Desktop / Cursor / VS Code)</h2>
+      <p style="margin:0 0 12px;color:#475569;font-size:14px">Independently verified and rated <strong>Grade A</strong> on <a href="https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp" style="color:#0284c7">Glama MCP Connectors</a> &amp; <a href="https://glama.ai/mcp/servers/@gcuong2102/us-uk-eu-grants-tenders-radar" style="color:#0284c7">Glama MCP Servers</a>:</p>
+      <p style="margin:0 0 12px"><a href="https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp"><img src="https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp/badges/score.svg" alt="Government Tenders &amp; Federal Grants Radar MCP connector Grade A" /></a></p>
       <pre class="mono">{
   "mcpServers": {
     "government-grants-tenders": {
       "url": "https://tp-api.neveruploadpdf.com/v1/mcp"
+    }
+  }
+}</pre>
+      <p style="margin:12px 0 8px;color:#475569;font-size:14px">Or run locally over stdio with <code>npx</code> (set optional <code>APIFY_TOKEN</code> to unlock full 60,000+ live multi-industry searches at $0.50/1K):</p>
+      <pre class="mono">{
+  "mcpServers": {
+    "government-grants-tenders": {
+      "command": "npx",
+      "args": ["-y", "github:gcuong2102/us-uk-eu-grants-tenders-radar"]
     }
   }
 }</pre>

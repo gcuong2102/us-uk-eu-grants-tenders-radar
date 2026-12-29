@@ -1,0 +1,38 @@
+{
+  "name": "government-grants-tenders-mcp",
+  "version": "1.3.3",
+  "description": "MCP Server for live US SAM.gov federal contracts, Grants.gov grants, EU TED (English), UK Contracts Finder/FTS & AusTender procurement opportunities.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Gia Cuong Dam",
+  "homepage": "https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar.git"
+  },
+  "bin": {
+    "government-grants-tenders-mcp": "./bin/tenderpulse-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sam-gov",
+    "grants-gov",
+    "eu-ted",
+    "uk-contracts-finder",
+    "austender",
+    "government-contracts",
+    "procurement"
+  ]
+}

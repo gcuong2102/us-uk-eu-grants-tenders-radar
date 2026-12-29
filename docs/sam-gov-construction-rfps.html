@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open US Federal Construction &amp; Infrastructure Contracts on SAM.gov (JSON / CSV)</title>
+  <meta name="description" content="Daily-updated feed of active US federal construction, roofing, HVAC, civil engineering &amp; facility modernization solicitations on SAM.gov (NAICS 236, 237, 238). Export full JSON/CSV at $0.50/1K without a SAM API key." />
+  <link rel="canonical" href="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/sam-gov-construction-rfps.html" />
+  <meta property="og:title" content="Open US Federal Construction &amp; Infrastructure Contracts on SAM.gov (JSON / CSV)" />
+  <meta property="og:description" content="Daily-updated feed of active US federal construction, roofing, HVAC, civil engineering &amp; facility modernization solicitations on SAM.gov (NAICS 236, 237, 238). Export full JSON/CSV at $0.50/1K without a SAM API key." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/sam-gov-construction-rfps.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Open US Federal Construction & Infrastructure RFPs on SAM.gov","description":"Daily-updated feed of active US federal construction, roofing, HVAC, civil engineering & facility modernization solicitations on SAM.gov (NAICS 236, 237, 238). Export full JSON/CSV at $0.50/1K without a SAM API key.","url":"https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/sam-gov-construction-rfps.html","dateModified":"2026-12-29","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"name":"Design/Build Maintenance and Repair Army Reserve (MRAR) of the Charleston Armed Forces Reserve Center, Building 17001 located in Charleston (Cross Lanes), West Virginia (WV)","url":"https://sam.gov/opp/656d76f0028e4d688bdde45fe4bc663d/view"},{"@type":"ListItem","position":2,"name":"5670--POD S MODULARS WALLS Brand Name or Equal","url":"https://sam.gov/opp/75146e318e74407ca194c612deb16b33/view"},{"@type":"ListItem","position":3,"name":"Calais Ferry Point Land Port of Entry, Maine Construction Services","url":"https://sam.gov/opp/dbdc4cf8bbd5433b9658c402d9b03c01/view"},{"@type":"ListItem","position":4,"name":"Electrical Safety Analyzer & Patient Simulator - EAST INDIANAPOLIS VA Clinic","url":"https://sam.gov/opp/21ef8f2d87cd40f2989d03afa4c9b49b/view"},{"@type":"ListItem","position":5,"name":"95--SHEET,METAL","url":"https://sam.gov/opp/540db610aebd4a08847dee6a95f0a713/view"},{"@type":"ListItem","position":6,"name":"17--COVER KIT,AIRCRAFT SHI","url":"https://sam.gov/opp/764b23af5f864788962180fcac4e8769/view"},{"@type":"ListItem","position":7,"name":"Utilities Privatization of the Water System at U.S. Army Garrison-Hawaii (USAG-HI), Island of Oahu","url":"https://sam.gov/opp/f68bb4c9b6284cb582ee07fbbe6307ab/view"},{"@type":"ListItem","position":8,"name":"44--HEATER,FLUID,INDUSTRIA","url":"https://sam.gov/opp/ce2faa0268034672bba4bfcbce4184ca/view"},{"@type":"ListItem","position":9,"name":"Communications Firm for MCC Nepal Compact","url":"https://sam.gov/opp/95f183a2b23d44daba8678c15e835e50/view"},{"@type":"ListItem","position":10,"name":"LCS, SMYU 26-1044, REPLACE OUTDATED TRANSFORMERS, BASE-WIDE, Osan AB.","url":"https://sam.gov/opp/1bd8d90df4e2496c93edd93743d37856/view"}]}</script>
+  <style>
+    body { margin:0; font-family:'Plus Jakarta Sans',-apple-system,sans-serif; background:#f6f8fa; color:#0f172a; line-height:1.6; font-size:15px; -webkit-font-smoothing:antialiased; }
+    .mono { font-family:'JetBrains Mono',monospace; font-size:13px; font-variant-numeric:tabular-nums; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+    header { background:#fff; border-bottom:1px solid rgba(15,23,42,0.09); padding:16px 0; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .nav a { color:#475569; text-decoration:none; font-size:14px; font-weight:500; }
+    .nav a:hover { color:#0f172a; }
+    .hero { padding:48px 0 28px; }
+    .updated { display:inline-flex; align-items:center; gap:8px; font-size:13px; color:#475569; background:#fff; border:1px solid rgba(15,23,42,0.09); padding:4px 12px; border-radius:14px; margin-bottom:16px; }
+    .dot { width:8px; height:8px; border-radius:4px; background:#047857; }
+    h1 { margin:0 0 12px; font-size:clamp(26px,3.6vw,38px); font-weight:600; letter-spacing:-0.02em; line-height:1.18; }
+    .lead { margin:0 0 24px; color:#475569; font-size:16.5px; max-width:760px; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; height:40px; padding:0 16px; border-radius:8px; font-size:14px; font-weight:500; text-decoration:none; }
+    .btn-primary { background:#0f172a; color:#fff; }
+    .btn-secondary { background:#fff; color:#0f172a; border:1px solid rgba(15,23,42,0.18); }
+    .card { background:#fff; border:1px solid rgba(15,23,42,0.09); border-radius:14px; padding:24px; margin-bottom:24px; }
+    .card h2 { margin:0 0 12px; font-size:18px; font-weight:600; }
+    .row { padding:16px 0; border-top:1px solid rgba(15,23,42,0.09); display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; }
+    .row-main { max-width:780px; }
+    .row-title { font-weight:600; color:#0f172a; text-decoration:none; display:block; margin-bottom:4px; }
+    .row-title:hover { color:#0284c7; }
+    .meta { font-size:13px; color:#64748b; }
+    .sum { font-size:14px; color:#475569; margin-top:4px; }
+    .btn-sm { display:inline-flex; align-items:center; height:32px; padding:0 12px; border-radius:6px; font-size:13px; font-weight:500; color:#0f172a; background:#f1f5f9; text-decoration:none; border:1px solid rgba(15,23,42,0.12); }
+    pre { background:#0f172a; color:#e2e8f0; padding:16px; border-radius:10px; overflow-x:auto; font-size:13px; margin:0; }
+    .links-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px; }
+    .links-grid a { color:#0284c7; text-decoration:none; font-size:14px; }
+    .links-grid a:hover { text-decoration:underline; }
+    footer { padding:32px 0 48px; color:#64748b; font-size:13px; border-top:1px solid rgba(15,23,42,0.09); margin-top:36px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="./" style="color:#0f172a;font-weight:600">TenderPulse Open Procurement Radar</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="./sam-gov-api.html">SAM.gov API</a>
+        <a href="./grants-gov-api.html">Grants.gov API</a>
+        <a href="./eu-ted-english-api.html">EU TED English</a>
+        <a href="./uk-contracts-finder-api.html">UK OCDS</a>
+        <a href="./mcp-government-tenders.html">MCP Server</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="updated mono"><span class="dot"></span>Snapshot updated 2026-12-29 · $0.50 / 1,000 records · $0 start fee</div>
+      <h1>Open US Federal Construction &amp; Infrastructure RFPs on SAM.gov</h1>
+      <p class="lead">Pre-rendered daily snapshot of active United States federal construction, facility upgrade, civil engineering, and design-build contract opportunities on SAM.gov across Army Corps of Engineers, VA, NAVFAC, GSA, and Air Force.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper">Export All 3,300+ Construction RFPs on Apify ($0.50 / 1K)</a>
+        <a class="btn btn-secondary" href="./mcp-government-tenders.html">Connect Claude / Cursor MCP</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Open Opportunities (2026-12-29)</h2>
+      <div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/656d76f0028e4d688bdde45fe4bc663d/view" target="_blank" rel="noopener">Design/Build Maintenance and Repair Army Reserve (MRAR) of the Charleston Armed Forces Reserve Center, Building 17001 located in Charleston (Cross Lanes), West Virginia (WV)</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEPT OF THE ARMY · Est. Value: See Notice · Deadline: 2027-01-29</div>
+            <div class="sum">*************************************************************** AMENDMNENT 0002 IS ISSUED TO PHASE II SELECTED OFFERORS ONLY *****************************************************************************************************************************</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/75146e318e74407ca194c612deb16b33/view" target="_blank" rel="noopener">5670--POD S MODULARS WALLS Brand Name or Equal</a>
+            <div class="meta mono">VETERANS AFFAIRS, DEPARTMENT OF — 246-NETWORK CONTRACTING OFFICE 6 (36C246) · Est. Value: See Notice · Deadline: 2027-01-15</div>
+            <div class="sum">VA Hampton Healthcare System (VAHHCS) Bldg. 148S Modular Demountable Walls Prepared by: Lawson Dyson STATEMENT OF WORK 1.0 GENERAL SCOPE The Veterans Health Administration (VHA) has a requirement for modular, demountable architectural wall system</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/dbdc4cf8bbd5433b9658c402d9b03c01/view" target="_blank" rel="noopener">Calais Ferry Point Land Port of Entry, Maine Construction Services</a>
+            <div class="meta mono">GENERAL SERVICES ADMINISTRATION — PUBLIC BUILDINGS SERVICE · Est. Value: See Notice · Deadline: 2027-01-13</div>
+            <div class="sum">This is a Sources Sought Notice for Construction Services for the U.S. Land Port of Entry in Calais Ferry Point, ME. THIS IS NOT A REQUEST FOR PROPOSALS, QUOTATIONS OR BIDS. The U.S.</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/21ef8f2d87cd40f2989d03afa4c9b49b/view" target="_blank" rel="noopener">Electrical Safety Analyzer &amp; Patient Simulator - EAST INDIANAPOLIS VA Clinic</a>
+            <div class="meta mono">VETERANS AFFAIRS, DEPARTMENT OF — 250-NETWORK CONTRACT OFFICE 10 (36C250) · Est. Value: See Notice · Deadline: 2027-01-11</div>
+            <div class="sum">This is a SOURCES SOUGHT request for informational and planning purposes only and shall not be construed as a solicitation or as an obligation or commitment by the Government at this time. Please do not send a pro</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/540db610aebd4a08847dee6a95f0a713/view" target="_blank" rel="noopener">95--SHEET,METAL</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEFENSE LOGISTICS AGENCY · Est. Value: See Notice · Deadline: 2027-01-11</div>
+            <div class="sum">Proposed procurement for NSN 9535005231087 SHEET,METAL: Line 0001 Qty 2 UI SH Deliver To: W1A8 DLA DISTRIBUTION By: 0160 DAYS ADO The solicitation is an RFQ and will be available at the link provided in this notice. Hard copies of this solicit</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/764b23af5f864788962180fcac4e8769/view" target="_blank" rel="noopener">17--COVER KIT,AIRCRAFT SHI</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEFENSE LOGISTICS AGENCY · Est. Value: See Notice · Deadline: 2027-01-11</div>
+            <div class="sum">Proposed procurement for NSN 1730016820631 COVER KIT,AIRCRAFT SHI: Line 0001 Qty 8 UI EA Deliver To: ADMINISTRATION DE LA DEFENSE NATION By: 0005 DAYS ADO Approved source is 8V613 7-562100004-631. The solicitation is an RFQ and will be availabl</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/f68bb4c9b6284cb582ee07fbbe6307ab/view" target="_blank" rel="noopener">Utilities Privatization of the Water System at U.S. Army Garrison-Hawaii (USAG-HI), Island of Oahu</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEFENSE LOGISTICS AGENCY · Est. Value: See Notice · Deadline: 2027-01-07</div>
+            <div class="sum">DLA Energy, in conjunction with the United States Army, plans to offer the privatization of the Water distribution (NAICS 221310) utility system at U.S. Army Garrison-Hawaii, Island of Oahu. Utilities Privatization (UP) is defined as</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/ce2faa0268034672bba4bfcbce4184ca/view" target="_blank" rel="noopener">44--HEATER,FLUID,INDUSTRIA</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEFENSE LOGISTICS AGENCY · Est. Value: See Notice · Deadline: 2027-01-11</div>
+            <div class="sum">Proposed procurement for NSN 4420011346770 HEATER,FLUID,INDUSTRIA: Line 0001 Qty 1 UI EA Deliver To: USS FRANK CABLE MSC CIVMAR DET By: 0020 DAYS ADO Approved sources are 95368 SD-A-015-76-SW1; 95368 SW1A03. The solicitation is an RFQ and will</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/95f183a2b23d44daba8678c15e835e50/view" target="_blank" rel="noopener">Communications Firm for MCC Nepal Compact</a>
+            <div class="meta mono">STATE, DEPARTMENT OF — U.S. EMBASSY KATHMANDU · Est. Value: See Notice · Deadline: 2027-01-28</div>
+            <div class="sum">The requirement is for communications strategy development, content production, and implementation support for the MCC Nepal Compact, including audience research, construction communications, project success stories, and Compact closur</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+<div class="row">
+          <div class="row-main">
+            <a class="row-title" href="https://sam.gov/opp/1bd8d90df4e2496c93edd93743d37856/view" target="_blank" rel="noopener">LCS, SMYU 26-1044, REPLACE OUTDATED TRANSFORMERS, BASE-WIDE, Osan AB.</a>
+            <div class="meta mono">DEPT OF DEFENSE — DEPT OF THE ARMY · Est. Value: See Notice · Deadline: 2027-02-14</div>
+            <div class="sum">The Government is issuing this Request for Task Proposal (RTOP) under IDIQ Contract Number (W91QVN-24-D-0059, -0062, -0063, -0064, -0067, -0069, -0070, -0073, -0076, -0078, -0084, -0085) in accordance with FAR Part 16.505(b). This RTOP is for the con</div>
+          </div>
+          <a class="btn-sm" href="https://apify.com/facile_jar/sam-gov-tenders-ai-scraper" target="_blank" rel="noopener">Export JSON</a>
+        </div>
+    </section>
+
+    <section class="card">
+      <h2>Automate Full Dataset Extraction via HTTP, Python or n8n</h2>
+      <pre class="mono">curl -X POST "https://api.apify.com/v2/acts/facile_jar~sam-gov-tenders-ai-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"query":"construction","naics":"236220","noticeType":"o,k,p,r","techOnly":false,"maxItems":100}'</pre>
+    </section>
+
+    <section class="card">
+      <h2>Explore More Daily Government Procurement Feeds</h2>
+      <div class="links-grid">
+        <a href="./sam-gov-cybersecurity-it-contracts.html">Open US Federal &amp; DoD Cybersecurity, Cloud &amp; Software Contracts</a>
+        <a href="./sam-gov-small-business-set-aside.html">Small Business, 8(a), SDVOSB, HUBZone &amp; WOSB Federal Contracts</a>
+        <a href="./sbir-sttr-startup-grants.html">Open Non-Dilutive Tech, R&amp;D, SBIR/STTR &amp; Federal Innovation Grants</a>
+        <a href="./nonprofit-healthcare-education-grants.html">Open US Federal Grants for Nonprofits, Healthcare &amp; Universities</a>
+        <a href="./germany-public-tenders-english.html">Open German Public Procurement Tenders Translated to Plain English</a>
+        <a href="./france-netherlands-tenders-english.html">Open French, Dutch &amp; Benelux Public Tenders Translated to English</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="./" style="color:#475569">Global Radar Home</a> ·
+    <a href="https://glama.ai/mcp/connectors/io.github.gcuong2102/government-grants-tenders-mcp" style="color:#475569">Glama Grade-A MCP Connector</a> ·
+    <a href="https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar" style="color:#475569">GitHub &amp; n8n Workflow</a>
+  </footer>
+</body>
+</html>
